@@ -1,4 +1,4 @@
-#Innovación y Oportunidades en el Desarrollo de Software
+# Innovación y Oportunidades en el Desarrollo de Software
 
 ## 1. Introducción: Mi trayectoria y visión
 
