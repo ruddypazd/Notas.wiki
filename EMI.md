@@ -1,7 +1,5 @@
 #Innovación y Oportunidades en el Desarrollo de Software
 
----
-
 ## 1. Introducción: Mi trayectoria y visión
 
 - **Saludo y presentación personal**:
@@ -12,8 +10,6 @@
 - **Contexto del desarrollo de software en Bolivia**:
    - Breve análisis del crecimiento de la industria tecnológica en Bolivia.
    - Oportunidades para desarrolladores y empresarios en este sector.
-
----
 
 ## 2. Mi evolución en el desarrollo de software: De técnico a CEO (15 minutos)
 
@@ -29,8 +25,6 @@
    - Cómo la experiencia en desarrollo senior te facilitó la transición hacia la gestión y la dirección de una empresa.
    - Balance entre mantenerte actualizado en las tecnologías mientras lideras un equipo y tomas decisiones de alto nivel.
 
----
-
 ## 3. El desarrollo de Servisofts: Creación, crecimiento y estrategia (15 minutos)
 
 - **Fundación de Servisofts**:
@@ -44,8 +38,6 @@
 - **Cultura empresarial**:
    - Cómo has desarrollado una cultura empresarial orientada a la innovación y a la mejora continua.
    - Estrategias para motivar y gestionar equipos técnicos, desde un enfoque de liderazgo técnico.
-
----
 
 ## 4. Mi experiencia como desarrollador senior: Ejemplos de proyectos clave (20 minutos)
 
@@ -62,8 +54,6 @@
    - Tu enfoque en mantenerte actualizado: exploración de inteligencia artificial, blockchain, y su impacto en el desarrollo de software actual.
    - Casos de uso de estas tecnologías en proyectos recientes.
 
----
-
 ## 5. Liderazgo técnico y gestión de proyectos (15 minutos)
 
 - **Metodologías ágiles y liderazgo técnico**:
@@ -78,8 +68,6 @@
    - Cómo has gestionado equipos de desarrolladores, asegurando un crecimiento continuo y fomentando el aprendizaje.
    - La importancia de formar talento local en Bolivia y tu enfoque en el desarrollo profesional de tu equipo.
 
----
-
 ## 6. E-commerce, QR y sistemas integrados (15 minutos)
 
 - **Soluciones de e-commerce por QR**:
@@ -89,8 +77,6 @@
 - **Integración con plataformas**:
    - Cómo has logrado integrar soluciones de e-commerce, facturación, y ERP en un solo ecosistema para los clientes.
    - Descripción de las herramientas y APIs utilizadas para lograr estas integraciones de manera eficiente.
-
----
 
 ## 7. Aspecto financiero y manejo de una empresa tecnológica (15 minutos)
 
@@ -106,8 +92,6 @@
    - Tus planes para expandir Servisofts en mercados internacionales.
    - Estrategias para atraer nuevos clientes y fortalecer la presencia en el extranjero.
 
----
-
 ## 8. Tendencias y el futuro del desarrollo de software en Bolivia (10 minutos)
 
 - **Nuevas tendencias tecnológicas**:
@@ -118,8 +102,6 @@
    - Tu visión para el futuro de la empresa, incluyendo nuevos desarrollos tecnológicos, expansión de mercados, y mejora continua.
    - Cómo te preparas para los cambios tecnológicos y aseguras que tu equipo esté siempre a la vanguardia.
 
----
-
 ## 9. Conclusión y reflexión final (5 minutos)
 
 - **Resumen de los temas tratados**:
@@ -129,8 +111,6 @@
 - **Mensaje inspirador**:
    - Reflexión sobre cómo los desarrolladores en Bolivia pueden contribuir al crecimiento tecnológico del país.
    - Agradecimiento al público y apertura para preguntas.
-
----
 
 ## 10. Sesión de preguntas y respuestas (10-15 minutos)
 
