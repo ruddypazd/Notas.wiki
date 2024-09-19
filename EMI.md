@@ -1,118 +1,101 @@
-# Innovación y Oportunidades en el Desarrollo de Software
+# Guion de la disertación: "La Evolución de Servisofts: Dos hermanos y una visión tecnológica"
 
-## 1. Introducción: Mi trayectoria y visión (5 minutos)
+---
 
-- **Saludo y presentación personal**:
-   - Soy Ruddy Paz Demiquel Ing. de Sistemas, desarrollador senior y CEO de Servisofts Srl.
-   - Mi experiencia en el sector del desarrollo de software, desde el nivel técnico hasta la dirección de empresas es .....
-   - Es dificil mantener un balance entre el liderazgo empresarial, la experiencia en desarrollo y las soluciones tecnológicas que has implementado.
+## 1. Introducción: Dos hermanos, una misión (5 minutos)
 
-- **Contexto del desarrollo de software en Bolivia**:
-   - Breve análisis del crecimiento de la industria tecnológica en Bolivia.
-   - Oportunidades para desarrolladores y empresarios en este sector.
+**Ricardo:**  
+*Buenos días a todos. Mi nombre es Ricardo Paz Demiquel, y junto con mi hermano Ruddy, somos los cofundadores de **Servisofts**. Hoy queremos compartir con ustedes nuestra historia: cómo comenzamos, los desafíos que enfrentamos y cómo hemos logrado crecer y evolucionar en el mundo del desarrollo de software en Bolivia.*
 
-## 2. Mi evolución en el desarrollo de software: De técnico a CEO (15 minutos)
+**Ruddy:**  
+*Gracias, Ricardo. Soy Ruddy Paz Demiquel, y al igual que Ricardo, tengo una gran pasión por la tecnología. Ambos compartimos la visión de llevar soluciones tecnológicas innovadoras al mercado boliviano y, con el tiempo, más allá. Nuestro viaje no ha sido fácil, pero ha estado lleno de aprendizaje, innovación y crecimiento continuo.*
 
-- **Comienzos en desarrollo de software**:
-   - Cómo comenzaste tu carrera como desarrollador, tus primeros proyectos y los lenguajes de programación que dominaste.
-   - Experiencia en proyectos complejos en distintas tecnologías: Java, C#, C++, Python, SQL, etc.
+---
 
-- **Transición hacia el liderazgo técnico**:
-   - Explicación de cómo fuiste asumiendo roles de liderazgo técnico en proyectos grandes.
-   - Mención de cómo tu experiencia técnica te ayudó a tomar decisiones estratégicas y técnicas dentro de tus empresas.
+## 2. El inicio: De Servisis a Servisofts (10 minutos)
 
-- **El salto a CEO**:
-   - Cómo la experiencia en desarrollo senior te facilitó la transición hacia la gestión y la dirección de una empresa.
-   - Balance entre mantenerte actualizado en las tecnologías mientras lideras un equipo y tomas decisiones de alto nivel.
+**Ricardo:**  
+*Nuestra primera empresa, **Servisis**, comenzó como muchos otros proyectos: con muchas ganas y poca experiencia. Ofrecíamos desarrollos de páginas web y sistemas a medida para clientes locales. Sin embargo, pronto nos dimos cuenta de que estábamos enfrentando problemas operativos que no podíamos resolver con las herramientas y el conocimiento que teníamos en ese momento.*
 
-## 3. El desarrollo de Servisofts: Creación, crecimiento y estrategia (15 minutos)
+**Ruddy:**  
+*Exactamente, Ricardo. Nuestros sistemas monolíticos nos causaban retrasos en los proyectos y complicaciones técnicas. El mercado exigía más velocidad y calidad de lo que podíamos ofrecer en ese momento, lo que eventualmente llevó al cierre de **Servisis**. Pero, como se dice, cuando una puerta se cierra, otra se abre.*
 
-- **Fundación de Servisofts**:
-   - Motivación detrás de la creación de Servisofts, tus primeros clientes, y las soluciones que desarrollaste para el mercado boliviano.
-   - Evolución de la empresa desde proyectos pequeños hasta el desarrollo de soluciones complejas, como ERPs y sistemas de facturación.
+---
 
-- **Diversificación de servicios**:
-   - Servicios actuales de Servisofts: software móvil, web, escritorio, SaaS.
-   - Casos de éxito: cómo las soluciones personalizadas a medida y el SaaS han transformado las operaciones de empresas locales y regionales.
+## 3. El renacimiento: El nacimiento de Servisofts y el descubrimiento de los microservicios (10 minutos)
 
-- **Cultura empresarial**:
-   - Cómo has desarrollado una cultura empresarial orientada a la innovación y a la mejora continua.
-   - Estrategias para motivar y gestionar equipos técnicos, desde un enfoque de liderazgo técnico.
+**Ricardo:**  
+*A pesar del cierre de **Servisis**, nunca perdimos la motivación. Sabíamos que el desarrollo de software estaba evolucionando rápidamente y que teníamos que aprender nuevas tecnologías para mantenernos competitivos. Fue entonces cuando descubrimos los **microservicios**. Esta nueva arquitectura nos permitía dividir los sistemas en partes más manejables y eficientes.*
 
-## 4. Mi experiencia como desarrollador senior: Ejemplos de proyectos clave (20 minutos)
+**Ruddy:**  
+*Así es. Nos sumergimos de lleno en esta tecnología, y fue en esos momentos libres entre trabajos y estudios cuando dimos forma a lo que hoy conocemos como **Servisofts**. Ya no éramos una empresa centrada en proyectos pequeños; ahora éramos una estructura flexible y poderosa, capaz de adaptarse a las necesidades del mercado.*
 
-- **Casos prácticos de desarrollo de software**:
-   - Proyectos destacados en los que has trabajado, detallando tu rol y los retos técnicos que enfrentaste.
-   - Tecnologías clave: desarrollo de aplicaciones en Java, C++, C#, sistemas distribuidos, bases de datos (SQL y NoSQL).
-   - Soluciones innovadoras que has implementado, como ERPs personalizados, integraciones con APIs, y sistemas móviles avanzados.
+**Ricardo:**  
+*Nuestro primer paso fue crear el **Servicio 001**, un cluster que se encargaba de gestionar el acceso, la comunicación y la seguridad de los distintos microservicios. A partir de ahí, desarrollamos el **Servicio 002**, que gestionaba toda la parte de usuarios: contraseñas, integración con redes sociales, etc. Esta estructura modular fue clave para nuestro éxito.*
 
-- **Desafíos técnicos y cómo los superaste**:
-   - Retos específicos en la implementación de software, como escalabilidad, rendimiento, o integración con plataformas de terceros.
-   - Cómo tus decisiones técnicas y experiencia te permitieron resolver problemas complejos.
+---
 
-- **Integración de nuevas tecnologías**:
-   - Tu enfoque en mantenerte actualizado: exploración de inteligencia artificial, blockchain, y su impacto en el desarrollo de software actual.
-   - Casos de uso de estas tecnologías en proyectos recientes.
+## 4. Los primeros proyectos: Clínica Niño Jesús y Motonet (10 minutos)
 
-## 5. Liderazgo técnico y gestión de proyectos (15 minutos)
+**Ruddy:**  
+*Nuestros primeros clientes importantes llegaron poco después de esta reinvención. Uno de ellos fue la **Clínica Niño Jesús**, para la cual desarrollamos una app que permitía a los usuarios solicitar ambulancias y acceder a resultados de laboratorio en línea. Aunque tuvimos algunos problemas técnicos al principio, con varios meses de ajustes, logramos que la app funcionara perfectamente en producción.*
 
-- **Metodologías ágiles y liderazgo técnico**:
-   - Cómo implementas metodologías ágiles en el desarrollo de software en Servisofts.
-   - Balance entre la flexibilidad que ofrecen estas metodologías y la necesidad de mantener un enfoque técnico sólido.
+**Ricardo:**  
+*Otro proyecto clave fue **Motonet**, una app estilo Uber pero para motocicletas. Este proyecto fue particularmente desafiante, ya que el diseño de la app cambió dos veces durante el desarrollo, duplicando casi el tiempo estimado. Sin embargo, al final, entregamos una solución funcional y el cliente quedó satisfecho. Estos primeros proyectos consolidaron nuestra estructura y nos demostraron que los microservicios eran el camino correcto.*
 
-- **Toma de decisiones estratégicas en proyectos complejos**:
-   - Casos en los que tu rol como líder técnico te ha permitido tomar decisiones clave para el éxito del proyecto.
-   - Ejemplos de proyectos en los que tu visión técnica permitió que los equipos alcanzaran sus metas.
+---
 
-- **Gestión de recursos humanos en proyectos técnicos**:
-   - Cómo has gestionado equipos de desarrolladores, asegurando un crecimiento continuo y fomentando el aprendizaje.
-   - La importancia de formar talento local en Bolivia y tu enfoque en el desarrollo profesional de tu equipo.
+## 5. Expansión tecnológica: El proyecto ENERGY SMART (10 minutos)
 
-## 6. E-commerce, QR y sistemas integrados (15 minutos)
+**Ricardo:**  
+*Con la experiencia adquirida, llegó el siguiente reto: **ENERGY SMART**. Este proyecto nos llevó a un nuevo nivel, integrando la tecnología del **Internet de las Cosas (IoT)** con nuestra infraestructura de microservicios. ENERGY SMART consistía en un medidor de energía inteligente que permitía controlar el consumo eléctrico de manera remota utilizando dispositivos Arduino.*
 
-- **Soluciones de e-commerce por QR**:
-   - Implementación de sistemas de pagos digitales mediante QR y su relevancia en el mercado boliviano.
-   - Casos de éxito de empresas locales que han adoptado estas soluciones para mejorar la experiencia del cliente y aumentar sus ventas.
+**Ruddy:**  
+*Este fue nuestro primer contacto con la **domótica**, y fue un gran paso adelante para nosotros. Pudimos integrar hardware con software de una manera innovadora y eficiente, lo que nos abrió la puerta a nuevas oportunidades y mercados. Este proyecto marcó el inicio de una nueva era para **Servisofts**, una en la que podíamos ofrecer soluciones que combinaban el mundo físico con el digital.*
 
-- **Integración con plataformas**:
-   - Cómo has logrado integrar soluciones de e-commerce, facturación, y ERP en un solo ecosistema para los clientes.
-   - Descripción de las herramientas y APIs utilizadas para lograr estas integraciones de manera eficiente.
+---
 
-## 7. Aspecto financiero y manejo de una empresa tecnológica (15 minutos)
+## 6. Consolidación de Servisofts: El caso de Calistenia (10 minutos)
 
-- **Planificación financiera en empresas de software**:
-   - Gestión de presupuestos en proyectos tecnológicos, asegurando rentabilidad y control de costos.
-   - Estrategias de inversión en desarrollo y tecnología, priorizando proyectos clave para el crecimiento de Servisofts.
+**Ricardo:**  
+*En este punto, comenzamos a ganar reconocimiento en el mercado local. Una de las experiencias más interesantes fue con **Calistenia**, una empresa que estaba en crisis porque su único desarrollador había dejado la empresa de repente. Curiosamente, tanto Ruddy como yo fuimos contactados por separado para ayudar, sin que la empresa supiera que éramos hermanos.*
 
-- **Rentabilidad de soluciones SaaS**:
-   - Cómo el modelo de negocio SaaS ha permitido generar ingresos recurrentes para la empresa.
-   - Ventajas y desafíos del modelo SaaS en comparación con el desarrollo de software a medida.
+**Ruddy:**  
+*Después de reunirnos con ellos, nos dimos cuenta de que su sistema estaba obsoleto y no era sostenible. Así que propusimos desarrollar un nuevo sistema desde cero. Así nació el **Sistema de Cajas Calistenia**, que incluía la gestión de usuarios, roles, sucursales, integración con bancos y mucho más. Fue un éxito rotundo y, hasta el día de hoy, seguimos trabajando con ellos implementando nuevas funcionalidades.*
 
-- **Crecimiento y expansión internacional**:
-   - Tus planes para expandir Servisofts en mercados internacionales.
-   - Estrategias para atraer nuevos clientes y fortalecer la presencia en el extranjero.
+---
 
-## 8. Tendencias y el futuro del desarrollo de software en Bolivia (10 minutos)
+## 7. Nuevos proyectos y la expansión de Servisofts (10 minutos)
 
-- **Nuevas tendencias tecnológicas**:
-   - Perspectivas sobre el impacto de tecnologías emergentes como inteligencia artificial, machine learning, blockchain, y la automatización en Bolivia.
-   - La importancia de la transformación digital en las empresas locales.
+**Ricardo:**  
+*Con cada nuevo proyecto, **Servisofts** fue creciendo y evolucionando. Algunos de nuestros proyectos recientes incluyen **Tapeke APP**, una plataforma para servicios, y **Casa Grande**, una solución para la gestión de un complejo inmobiliario. Además, hemos trabajado con clientes internacionales como **Staff Pro USA**, gestionando personal para eventos.*
 
-- **Visión para el futuro de Servisofts**:
-   - Tu visión para el futuro de la empresa, incluyendo nuevos desarrollos tecnológicos, expansión de mercados, y mejora continua.
-   - Cómo te preparas para los cambios tecnológicos y aseguras que tu equipo esté siempre a la vanguardia.
+**Ruddy:**  
+*Uno de nuestros proyectos más innovadores hasta la fecha ha sido el desarrollo de **SLAND**, un metaverso 3D que nos permitió abrir un nuevo departamento dedicado a la creación de experiencias virtuales. Con este proyecto, exploramos el mundo de la realidad virtual y aumentada, y seguimos creciendo en esta área con mucho entusiasmo.*
 
-## 9. Conclusión y reflexión final (5 minutos)
+---
 
-- **Resumen de los temas tratados**:
-   - Recapitulación de los puntos clave: tu experiencia técnica, el crecimiento de Servisofts, y los desafíos superados.
-   - La importancia del balance entre el liderazgo técnico y la visión empresarial.
+## 8. Futuro y oportunidades: Lo que está por venir (10 minutos)
 
-- **Mensaje inspirador**:
-   - Reflexión sobre cómo los desarrolladores en Bolivia pueden contribuir al crecimiento tecnológico del país.
-   - Agradecimiento al público y apertura para preguntas.
+**Ricardo:**  
+*Hoy, **Servisofts** está preparado para enfrentar los desafíos del futuro. Nos estamos preparando para integrar nuevas tecnologías como la **inteligencia artificial** y el **blockchain** en nuestros proyectos, asegurando que seguimos a la vanguardia de la innovación.*
+
+**Ruddy:**  
+*El crecimiento no ha terminado. Estamos constantemente buscando nuevas oportunidades, no solo en Bolivia, sino en mercados internacionales. Nuestro objetivo es seguir innovando, creando soluciones que mejoren la vida de nuestros clientes y que nos posicionen como una de las empresas tecnológicas más relevantes en la región.*
+
+---
+
+## 9. Conclusión: Reflexiones sobre el viaje de Servisofts (5 minutos)
+
+**Ricardo:**  
+*Ha sido un viaje increíble. Hemos aprendido mucho, hemos enfrentado desafíos y hemos crecido como empresa. Pero lo más importante es que nunca perdimos de vista nuestra misión: crear soluciones tecnológicas que impacten positivamente en las empresas y en la sociedad.*
+
+**Ruddy:**  
+*Y lo más emocionante es que todavía queda mucho por hacer. Servisofts está en constante evolución, y esperamos que esta historia que hoy compartimos sea solo el comienzo de algo aún más grande. Muchas gracias a todos por acompañarnos en este viaje.*
+
+---
 
 ## 10. Sesión de preguntas y respuestas (10-15 minutos)
 
-- **Interacción con el público**:
-   - Espacio para resolver dudas técnicas o empresariales, y profundizar en temas como liderazgo técnico, manejo financiero o implementación de soluciones específicas.
+**Ricardo y Ruddy:**  
+*Agradecemos su atención y ahora estamos abiertos a responder cualquier pregunta que tengan sobre nuestro recorrido, nuestros proyectos o el futuro de **Servisofts**.*
