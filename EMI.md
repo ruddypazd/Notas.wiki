@@ -1,11 +1,11 @@
 # Innovación y Oportunidades en el Desarrollo de Software
 
-## 1. Introducción: Mi trayectoria y visión
+## 1. Introducción: Mi trayectoria y visión (5 minutos)
 
 - **Saludo y presentación personal**:
-   - Soy Ruddy Paz Demiquel CEO de Servisofts y desarrollador senior.
-   - Breve descripción de tu experiencia en el sector del desarrollo de software, desde el nivel técnico hasta la dirección de empresas.
-   - Mención del enfoque de la disertación: balance entre el liderazgo empresarial, la experiencia en desarrollo y las soluciones tecnológicas que has implementado.
+   - Soy Ruddy Paz Demiquel Ing. de Sistemas, desarrollador senior y CEO de Servisofts Srl.
+   - Mi experiencia en el sector del desarrollo de software, desde el nivel técnico hasta la dirección de empresas es .....
+   - Es dificil mantener un balance entre el liderazgo empresarial, la experiencia en desarrollo y las soluciones tecnológicas que has implementado.
 
 - **Contexto del desarrollo de software en Bolivia**:
    - Breve análisis del crecimiento de la industria tecnológica en Bolivia.
