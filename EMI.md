@@ -5,7 +5,7 @@
 ## 1. Introducción: Mi trayectoria y visión (5-7 minutos)
 
 - **Saludo y presentación personal**:
-   - Breve presentación de ti mismo como CEO de Servisofts y desarrollador senior.
+   - Soy Ruddy Paz Demiquel CEO de Servisofts y desarrollador senior.
    - Breve descripción de tu experiencia en el sector del desarrollo de software, desde el nivel técnico hasta la dirección de empresas.
    - Mención del enfoque de la disertación: balance entre el liderazgo empresarial, la experiencia en desarrollo y las soluciones tecnológicas que has implementado.
 
