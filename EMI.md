@@ -1,4 +1,4 @@
-# Guion para disertación: Innovación y Oportunidades en el Desarrollo de Software
+#Innovación y Oportunidades en el Desarrollo de Software
 
 ---
 
