@@ -1,8 +1,8 @@
-# Guion para disertación: Desarrollo de software y liderazgo en Bolivia (1 hora y 30 minutos)
+# Guion para disertación: Innovación y Oportunidades en el Desarrollo de Software
 
 ---
 
-## 1. Introducción: Mi trayectoria y visión (5-7 minutos)
+## 1. Introducción: Mi trayectoria y visión
 
 - **Saludo y presentación personal**:
    - Soy Ruddy Paz Demiquel CEO de Servisofts y desarrollador senior.
